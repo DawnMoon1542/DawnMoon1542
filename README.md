@@ -47,9 +47,9 @@ I'm DawnMoon,a third-year undergraduate student, currently interning as an AI fu
 # Statistics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C214%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C219%20hrs%2058%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C208%20hrs%2034%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C213%20hrs%2044%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.36%20million%20lines%20of%20code-blue?style=flat)
 
@@ -90,37 +90,37 @@ Sunday                   208 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 11 hrs 53 mins      ███████░░░░░░░░░░░░░░░░░░   26.37 % 
-Python                   9 hrs 29 mins       █████░░░░░░░░░░░░░░░░░░░░   21.07 % 
-Other                    9 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   20.95 % 
-TypeScript               8 hrs 45 mins       █████░░░░░░░░░░░░░░░░░░░░   19.43 % 
-Bash                     1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
+Markdown                 12 hrs 31 mins      ███████░░░░░░░░░░░░░░░░░░   28.90 % 
+Python                   10 hrs 2 mins       ██████░░░░░░░░░░░░░░░░░░░   23.14 % 
+Other                    9 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   22.31 % 
+TypeScript               5 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
+Bash                     1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.49 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 43 hrs 12 mins (95.85%)
+⏱ AI Coding Time: 41 hrs 28 mins (95.67%)
 
-✍️ 34,553 lines written by AI, 621 lines written by hand (98.23% AI-written)
+✍️ 35,242 lines written by AI, 621 lines written by hand (98.27% AI-written)
 
-🔤 33,251,799 Input Tokens, 5,042,747 Output Tokens
+🔤 32,491,386 Input Tokens, 5,022,118 Output Tokens
 
-💵 $244.51 Estimated AI Cost This Week
+💵 $240.29 Estimated AI Cost This Week
 
-🧠 125 AI Sessions, 487 AI Prompts
+🧠 141 AI Sessions, 495 AI Prompts
 
-Opus                     14,838 lines        ██████████████░░░░░░░░░░░   55.47 % 
-Gemini                   8,017 lines         ███████░░░░░░░░░░░░░░░░░░   29.97 % 
-Sonnet                   3,895 lines         ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
+Opus                     14,838 lines        ██████████████░░░░░░░░░░░   55.50 % 
+Gemini                   8,017 lines         ███████░░░░░░░░░░░░░░░░░░   29.99 % 
+Sonnet                   3,879 lines         ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
 Grok                     2 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.23% of written lines came from AI
-📚 Verbose Prompter — average 2,453 characters per prompt
+🤖 AI-Driven — 98.27% of written lines came from AI
+📚 Verbose Prompter — average 2,490 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 2.22% of changed lines were hand-edited
+🚀 High AI Trust — 2.19% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -136,7 +136,7 @@ Swift                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 05:15:03 UTC
+ Last Updated on 03/12/2026 09:39:20 UTC
 <!--END_SECTION:waka-->
 
 ## Thanks
