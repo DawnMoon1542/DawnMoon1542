@@ -47,42 +47,42 @@ I'm DawnMoon,a third-year undergraduate student, currently interning as an AI fu
 # Statistics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C223%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C240%20hrs%2042%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C217%20hrs%2032%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C235%20hrs%2028%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.36%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 869.0 kB Used in GitHub's Storage 
+> 📦 869.1 kB Used in GitHub's Storage 
  > 
-> 🏆 585 Contributions in the Year 2026
+> 🏆 591 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 8 Public Repositories 
+> 📜 10 Public Repositories 
  > 
 > 🔑 23 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                448 commits         ██████░░░░░░░░░░░░░░░░░░░   24.05 % 
-🌆 Daytime                509 commits         ███████░░░░░░░░░░░░░░░░░░   27.32 % 
-🌃 Evening                631 commits         ████████░░░░░░░░░░░░░░░░░   33.87 % 
-🌙 Night                  275 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
+🌞 Morning                449 commits         ██████░░░░░░░░░░░░░░░░░░░   24.08 % 
+🌆 Daytime                509 commits         ███████░░░░░░░░░░░░░░░░░░   27.29 % 
+🌃 Evening                631 commits         ████████░░░░░░░░░░░░░░░░░   33.83 % 
+🌙 Night                  276 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   161 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
-Tuesday                  209 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
-Wednesday                349 commits         █████░░░░░░░░░░░░░░░░░░░░   18.73 % 
-Thursday                 461 commits         ██████░░░░░░░░░░░░░░░░░░░   24.75 % 
-Friday                   266 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.28 % 
-Saturday                 209 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
-Sunday                   208 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
+Monday                   161 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+Tuesday                  209 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.21 % 
+Wednesday                349 commits         █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
+Thursday                 461 commits         ██████░░░░░░░░░░░░░░░░░░░   24.72 % 
+Friday                   266 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.26 % 
+Saturday                 211 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.31 % 
+Sunday                   208 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
 ```
 
 
@@ -90,53 +90,53 @@ Sunday                   208 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 15 hrs 42 mins      █████████░░░░░░░░░░░░░░░░   34.46 % 
-Python                   10 hrs 45 mins      ██████░░░░░░░░░░░░░░░░░░░   23.60 % 
-Other                    8 hrs 22 mins       █████░░░░░░░░░░░░░░░░░░░░   18.38 % 
-TypeScript               4 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
-HTML                     1 hr 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
+Markdown                 14 hrs 58 mins      ████████░░░░░░░░░░░░░░░░░   31.10 % 
+Python                   9 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   19.57 % 
+Other                    7 hrs 56 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
+Go                       4 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
+TypeScript               4 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.47 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 43 hrs 34 mins (95.59%)
+⏱ AI Coding Time: 45 hrs 53 mins (95.32%)
 
-✍️ 30,069 lines written by AI, 272 lines written by hand (99.1% AI-written)
+✍️ 42,942 lines written by AI, 183 lines written by hand (99.58% AI-written)
 
-🔤 37,200,937 Input Tokens, 5,983,358 Output Tokens
+🔤 38,907,119 Input Tokens, 6,964,170 Output Tokens
 
-💵 $254.99 Estimated AI Cost This Week
+💵 $261.56 Estimated AI Cost This Week
 
-🧠 161 AI Sessions, 554 AI Prompts
+🧠 146 AI Sessions, 569 AI Prompts
 
-Opus                     15,590 lines        ████████████████████░░░░░   81.20 % 
-Sonnet                   2,496 lines         ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
-Gemini                   987 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
-Default                  124 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
-Grok                     2 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Opus                     25,683 lines        ████████████████████░░░░░   80.41 % 
+Sonnet                   3,311 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.37 % 
+Fable                    1,802 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
+Gemini                   997 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+Default                  124 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.1% of written lines came from AI
-📚 Verbose Prompter — average 2,956 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 1.88% of changed lines were hand-edited
+🤖 AI-Driven — 99.58% of written lines came from AI
+📚 Verbose Prompter — average 3,134 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 1.05% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   13 repos            ██████████░░░░░░░░░░░░░░░   39.39 % 
-HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
-TypeScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
-Kotlin                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
-Swift                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+Python                   13 repos            █████████░░░░░░░░░░░░░░░░   37.14 % 
+HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+Kotlin                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+Swift                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
 ```
 
 
 
 
- Last Updated on 04/12/2026 16:33:57 UTC
+ Last Updated on 05/12/2026 16:43:38 UTC
 <!--END_SECTION:waka-->
 
 ## Thanks
