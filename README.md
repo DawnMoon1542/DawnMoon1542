@@ -90,37 +90,37 @@ Sunday                   210 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 13 hrs 33 mins      ███████░░░░░░░░░░░░░░░░░░   28.36 % 
-Python                   9 hrs 39 mins       █████░░░░░░░░░░░░░░░░░░░░   20.21 % 
-JavaScript               9 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   19.70 % 
-Other                    6 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
-TypeScript               2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+Markdown                 10 hrs 54 mins      ██████░░░░░░░░░░░░░░░░░░░   24.17 % 
+Python                   9 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   21.84 % 
+Other                    6 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
+TypeScript               5 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
+JavaScript               5 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 46 hrs 24 mins (97.13%)
+⏱ AI Coding Time: 44 hrs 1 min (97.57%)
 
-✍️ 12,868 lines written by AI, 287 lines written by hand (97.82% AI-written)
+✍️ 15,228 lines written by AI, 158 lines written by hand (98.97% AI-written)
 
-🔤 44,093,745 Input Tokens, 6,885,248 Output Tokens
+🔤 42,760,026 Input Tokens, 5,515,985 Output Tokens
 
-💵 $254.88 Estimated AI Cost This Week
+💵 $294.87 Estimated AI Cost This Week
 
-🧠 214 AI Sessions, 517 AI Prompts
+🧠 218 AI Sessions, 556 AI Prompts
 
-Sonnet                   7,634 lines         █████████████████░░░░░░░░   68.81 % 
-Opus                     3,389 lines         ████████░░░░░░░░░░░░░░░░░   30.55 % 
-Grok                     72 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     4,918 lines         ████████████░░░░░░░░░░░░░   46.97 % 
+Sonnet                   4,569 lines         ███████████░░░░░░░░░░░░░░   43.63 % 
+Fable                    912 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
+Grok                     72 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.82% of written lines came from AI
-📚 Verbose Prompter — average 2,161 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 3.07% of changed lines were hand-edited
+🤖 AI-Driven — 98.97% of written lines came from AI
+📚 Verbose Prompter — average 2,009 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 2.95% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -136,7 +136,7 @@ Swift                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 23:22:05 UTC
+ Last Updated on 15/12/2026 04:17:35 UTC
 <!--END_SECTION:waka-->
 
 ## Thanks
