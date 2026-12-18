@@ -55,7 +55,7 @@ I'm DawnMoon,a third-year undergraduate student, currently interning as an AI fu
 
 **🐱 My GitHub Data** 
 
-> 📦 870.6 kB Used in GitHub's Storage 
+> 📦 870.7 kB Used in GitHub's Storage 
  > 
 > 🏆 608 Contributions in the Year 2026
  > 
@@ -68,21 +68,21 @@ I'm DawnMoon,a third-year undergraduate student, currently interning as an AI fu
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                450 commits         ██████░░░░░░░░░░░░░░░░░░░   23.95 % 
-🌆 Daytime                514 commits         ███████░░░░░░░░░░░░░░░░░░   27.35 % 
-🌃 Evening                639 commits         █████████░░░░░░░░░░░░░░░░   34.01 % 
-🌙 Night                  276 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
+🌞 Morning                450 commits         ██████░░░░░░░░░░░░░░░░░░░   23.92 % 
+🌆 Daytime                514 commits         ███████░░░░░░░░░░░░░░░░░░   27.33 % 
+🌃 Evening                641 commits         █████████░░░░░░░░░░░░░░░░   34.08 % 
+🌙 Night                  276 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
 Monday                   163 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.67 % 
-Tuesday                  209 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
-Wednesday                353 commits         █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
-Thursday                 465 commits         ██████░░░░░░░░░░░░░░░░░░░   24.75 % 
-Friday                   268 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.26 % 
-Saturday                 211 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.23 % 
-Sunday                   210 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
+Tuesday                  209 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Wednesday                353 commits         █████░░░░░░░░░░░░░░░░░░░░   18.77 % 
+Thursday                 465 commits         ██████░░░░░░░░░░░░░░░░░░░   24.72 % 
+Friday                   270 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+Saturday                 211 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
+Sunday                   210 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
 ```
 
 
@@ -90,37 +90,37 @@ Sunday                   210 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   13 hrs 40 mins      ███████░░░░░░░░░░░░░░░░░░   27.12 % 
-Markdown                 13 hrs 6 mins       ██████░░░░░░░░░░░░░░░░░░░   25.98 % 
-Other                    8 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
-TypeScript               5 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
-HTML                     3 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.46 % 
+Markdown                 11 hrs 31 mins      ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
+Python                   11 hrs 25 mins      ██████░░░░░░░░░░░░░░░░░░░   24.33 % 
+Other                    9 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
+TypeScript               5 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
+HTML                     4 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 49 hrs 38 mins (98.42%)
+⏱ AI Coding Time: 46 hrs 17 mins (98.57%)
 
-✍️ 35,401 lines written by AI, 36 lines written by hand (99.9% AI-written)
+✍️ 33,726 lines written by AI, 37 lines written by hand (99.89% AI-written)
 
-🔤 59,653,828 Input Tokens, 10,297,439 Output Tokens
+🔤 62,123,570 Input Tokens, 10,374,047 Output Tokens
 
-💵 $631.19 Estimated AI Cost This Week
+💵 $685.44 Estimated AI Cost This Week
 
-🧠 215 AI Sessions, 669 AI Prompts
+🧠 222 AI Sessions, 643 AI Prompts
 
-Opus                     11,079 lines        ████████████████░░░░░░░░░   65.49 % 
-Sonnet                   3,939 lines         ██████░░░░░░░░░░░░░░░░░░░   23.28 % 
-Fable                    1,161 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.86 % 
-GPT                      739 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     12,546 lines        ████████████████████░░░░░   79.54 % 
+Fable                    1,178 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
+GPT                      1,096 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+Cursor                   579 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
+Sonnet                   356 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.26 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.9% of written lines came from AI
-📚 Verbose Prompter — average 1,947 characters per prompt
+🤖 AI-Driven — 99.89% of written lines came from AI
+📚 Verbose Prompter — average 2,067 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.78% of changed lines were hand-edited
+🚀 High AI Trust — 0.97% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -136,7 +136,7 @@ Swift                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 14:47:08 UTC
+ Last Updated on 18/12/2026 14:32:49 UTC
 <!--END_SECTION:waka-->
 
 ## Thanks
